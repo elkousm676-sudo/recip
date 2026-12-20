@@ -1,37 +1,20 @@
 ---
-title: "About"
-description: "A bit about me and this blog."
+title: من نحن
+description: تعرّف على مدونة وصفات مطبخي، هدفها، وكيفاش كنقدمو وصفات طبخ وحلويات سهلة ومجربة.
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+مرحبًا بك في **وصفات مطبخي**، مساحة مخصصة للوصفات المنزلية السهلة والمضبوطة، مع تركيز خاص على المطبخ المغربي، الحلويات اليومية، والنصائح العملية اللي كتختصر الوقت في الكوزينة.
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+## علاش صاوبنا هاد المدونة؟
+الهدف ديالنا بسيط: نعطيو وصفات واضحة بمقادير مضبوطة وخطوات مباشرة، بلا تعقيدات ولا حشو زايد، باش أي واحد يقدر يوجّد وجبة زوينة في الدار.
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+## شنو غادي تلقى هنا؟
+* وصفات رئيسية وطواجن وأطباق يومية
+* حلويات ومخبوزات سهلة التحضير
+* أفكار لتنظيم المطبخ واختيار الأدوات المناسبة
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+## شفافية الروابط والإعلانات
+باش تبقى المدونة مجانية ومستمرة، قد نعرض في المستقبل إعلانات أو روابط تسويق بالعمولة (Affiliate) لبعض معدات الطبخ أو المكونات. إذا اشتريتي عبر شي رابط تابع، نقدر ناخدو عمولة بسيطة بلا أي زيادة في الثمن عليك.
 
-## Features
-
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
-
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
-
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+## تواصل معنا
+عندك اقتراح وصفة، ملاحظة، أو تعاون؟ تقدر تواصل معنا عبر صفحة التواصل أو عبر قنواتنا الرسمية.
